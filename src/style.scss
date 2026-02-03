@@ -3,6 +3,15 @@
 
 // Configuration
 @import "bootstrap/scss/functions";
+
+$primary: #e0a960;
+$secondary: #e6b97f;
+$body-bg: #faf6f2;
+$body-color:#19140e;
+$font-family-base: "Nunito";
+$headings-font-family: "source-serif-4";
+$headings-font-weight:        600;
+
 @import "bootstrap/scss/variables";
 @import "bootstrap/scss/variables-dark";
 @import "bootstrap/scss/maps";
